@@ -14,6 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -268,6 +269,81 @@ footer div{font-family:var(--mono);font-size:0.58rem;letter-spacing:0.1em}
   .float-cv{bottom:1rem;right:1rem}
   .work-header{padding-top:4rem}
 }
+
+/* ── HIG PASS (Dec 2026): accessibility, legibility, motion, appearance ── */
+/* Two typefaces only: serif for display, sans for everything else */
+:root{--mono:var(--sans);--muted:#475569;--r:10px;--on-dark-2:rgba(255,255,255,0.72);--on-dark-3:rgba(255,255,255,0.62);--focus:#2E75B6}
+body{font-weight:400;font-size:1.0625rem}
+
+/* Readable labels: 12px minimum, regular weight, sentence case */
+.hero-eyebrow-text,.stat-lbl,.section-kicker,.meta-label,.lang-level,.slide-tag,.slide-stl,.results-title,.skills-title,
+.tl-period,.tl-org,.edu-school,.edu-year,.cred-issuer,.cred-year,.avail-title,.contact-lbl,footer div,.lang-switch a,.lang-sep,.side-langs a{
+  font-size:0.8125rem;letter-spacing:0;text-transform:none;font-weight:500}
+.slide-tag{font-size:0.75rem}
+.btn,.cv-dl,.side-cv,.float-cv{font-size:0.9375rem;letter-spacing:0;text-transform:none;font-weight:600;min-height:44px;padding:0.7rem 1.35rem;border-radius:var(--r)}
+.side-close{font-size:0.9375rem;min-height:44px;min-width:44px}
+.about-body p,.meta-value,.lang-name{font-weight:400}
+.slide-body p,.tl-desc{font-size:0.9375rem;font-weight:400}
+.cred-name{font-size:0.9375rem}
+.result-label,.skills-list li,.avail-detail{font-size:0.875rem;font-weight:400}
+.contact-sub{font-size:1rem;font-weight:400}
+
+/* Contrast: secondary text on dark at 7:1 or better, body at 9:1 */
+.hero-eyebrow-text,.stat-lbl,.slide-stl,.results-title,.skills-title,.result-label,.slide-tag,.tl-period,.tl-org,
+.contact-lbl,.avail-title,.avail-detail,footer,.work-header .section-kicker,.exp-section .section-kicker,.contact-section .section-kicker,.contact-section .section-kicker[style]{color:var(--on-dark-3)!important}
+.hero-desc,.slide-body p,.tl-desc,.contact-sub,.skills-list li,.slide-intro{color:var(--on-dark-2)}
+.case-title-display{color:var(--on-dark-3)}
+.hero-name-line.italic,.contact-statement em,.exp-section h2 em,.contact-section h2 em{color:rgba(255,255,255,0.62)!important}
+.skills-list li::before,.contact-arr{color:var(--on-dark-3)}
+
+/* Hit targets: 44 x 44 */
+.burger{width:44px;height:44px;padding:12px}
+.slider-btn{width:44px;height:44px}
+.lang-switch a,.side-langs a{display:inline-flex;align-items:center;min-height:44px;padding:0 0.35rem}
+.lang-switch a.current,.side-langs a.current{text-decoration:underline;text-underline-offset:4px}
+.slider-dot{appearance:none;border:0;padding:21px 0;background-clip:content-box;height:44px}
+.slider-dots{gap:0.5rem}
+.slider-dot.active{background-clip:content-box}
+
+/* Visible navigation on wide layouts; menu button on narrow ones */
+.nav-links{display:none;gap:0.25rem;align-items:center}
+.nav-link{font-size:0.9375rem;font-weight:500;color:rgba(255,255,255,0.8);text-decoration:none;padding:0 0.7rem;min-height:44px;display:inline-flex;align-items:center;border-radius:var(--r);transition:color 0.2s,background 0.2s}
+.nav-link:hover{color:#fff;background:rgba(255,255,255,0.08)}
+nav.scrolled .nav-link{color:var(--ink)}
+nav.scrolled .nav-link:hover{background:var(--surface)}
+@media(min-width:1024px){.nav-links{display:flex}.burger{display:none}}
+
+
+/* Side menu list: stop the top-bar nav styles leaking into it (links were centred over Close) */
+.side-menu .side-nav{position:static;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;padding:0;background:none;border:0;backdrop-filter:none;z-index:auto}
+.side-link{min-height:44px;display:flex;align-items:center}
+
+/* Floating CV button stays out of the hero, where it covered the stats */
+.float-cv.is-hidden{opacity:0;pointer-events:none;transform:translateY(8px)}
+
+/* Keyboard focus */
+:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:4px}
+a:focus:not(:focus-visible),button:focus:not(:focus-visible){outline:none}
+
+/* Content stays visible if scripts don't run */
+html:not(.js) .reveal,html:not(.js) .tl-item,html:not(.js) .cred-cell,html:not(.js) .hero-name-line,html:not(.js) .hero-desc,html:not(.js) .hero-cta,html:not(.js) #heroEyebrow{opacity:1!important;transform:none!important}
+
+/* Reduced motion: no reveals, counters or smooth scrolling */
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:0.01ms!important;animation-duration:0.01ms!important;transition-delay:0s!important}
+  .reveal,.tl-item,.cred-cell,.hero-name-line,.hero-desc,.hero-cta,#heroEyebrow{opacity:1!important;transform:none!important}
+  .btn:hover,.float-cv:hover,.btn-dark:hover{transform:none}
+}
+
+/* Dark appearance follows the system setting */
+@media (prefers-color-scheme: dark){
+  :root{--bg:#0B1320;--surface:#101B2B;--surface-2:#16243A;--ink:#E8EDF4;--muted:#A3B0C2;--rule:rgba(255,255,255,0.1);--accent:#2E75B6;--accent-mid:#8FB8E8}
+  nav.scrolled{background:rgba(11,19,32,0.92)}
+  .btn-dark:hover,.side-cv:hover,.float-cv:hover{background:#245E93}
+  .side-overlay.open{background:rgba(0,0,0,0.6)}
+  ::-webkit-scrollbar-thumb{background:var(--accent)}
+}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-M7XW049P23"></script>
@@ -287,8 +363,9 @@ footer div{font-family:var(--mono);font-size:0.58rem;letter-spacing:0.1em}
 <nav id="nav" class="at-dark">
   <a href="#" class="nav-name">Malick Manso</a>
   <div class="nav-right">
+    <div class="nav-links"><a href="#about" class="nav-link">À propos</a><a href="#work" class="nav-link">Travaux</a><a href="#experience" class="nav-link">Expérience</a><a href="#credentials" class="nav-link">Formations</a><a href="#contact" class="nav-link">Contact</a></div>
     <div class="lang-switch">
-      <a href="index.html">EN</a><span class="lang-sep"> / </span><a href="nl.html">NL</a><span class="lang-sep"> / </span><a href="fr.html" class="current">FR</a>
+      <a href="index.html">EN</a><span class="lang-sep"> / </span><a href="nl.html">NL</a><span class="lang-sep"> / </span><a href="fr.html" class="current" aria-current="page">FR</a>
     </div>
     <button class="burger" id="burgerBtn" aria-label="Menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -296,9 +373,9 @@ footer div{font-family:var(--mono);font-size:0.58rem;letter-spacing:0.1em}
   </div>
 </nav>
 
-<div class="side-menu" id="sideMenu" aria-hidden="true">
+<div class="side-menu" id="sideMenu" aria-hidden="true" inert>
   <div class="side-inner">
-    <button class="side-close" id="sideClose" aria-label="Close">✕ close</button>
+    <button class="side-close" id="sideClose" aria-label="Fermer">✕ fermer</button>
     <nav class="side-nav">
       <a href="#about" class="side-link" onclick="closeSide()">À propos</a>
       <a href="#work" class="side-link" onclick="closeSide()">Travaux</a>
@@ -309,7 +386,7 @@ footer div{font-family:var(--mono);font-size:0.58rem;letter-spacing:0.1em}
     <div class="side-foot">
       <a href="malick-manso-cv.pdf" class="side-cv" download>↓ Download CV</a>
       <div class="side-langs">
-        <a href="index.html">EN</a><span style="font-family:var(--mono);font-size:0.65rem;color:var(--muted)"> / </span><a href="nl.html">NL</a><span style="font-family:var(--mono);font-size:0.65rem;color:var(--muted)"> / </span><a href="fr.html" class="current">FR</a>
+        <a href="index.html">EN</a><span style="font-family:var(--mono);font-size:0.65rem;color:var(--muted)"> / </span><a href="nl.html">NL</a><span style="font-family:var(--mono);font-size:0.65rem;color:var(--muted)"> / </span><a href="fr.html" class="current" aria-current="page">FR</a>
       </div>
     </div>
   </div>
@@ -338,18 +415,18 @@ footer div{font-family:var(--mono);font-size:0.58rem;letter-spacing:0.1em}
     </div>
   </div>
   <div class="hero-stats" id="heroStats">
-    <div class="hero-stat"><div class="stat-num" data-prefix="€" data-target="350" data-suffix="K">€0</div><div class="stat-lbl">Budget média annuel</div></div>
-    <div class="hero-stat"><div class="stat-num" data-target="7">0</div><div class="stat-lbl">Pays</div></div>
-    <div class="hero-stat"><div class="stat-num" data-target="20" data-suffix="+">0</div><div class="stat-lbl">Certifications</div></div>
-    <div class="hero-stat"><div class="stat-num" data-prefix="$" data-target="300" data-suffix="K">$0</div><div class="stat-lbl">Dépenses pub, une campagne</div></div>
-    <div class="hero-stat"><div class="stat-num" data-target="22" data-suffix="M+">0</div><div class="stat-lbl">Portée unique</div></div>
-    <div class="hero-stat"><div class="stat-num" data-target="30" data-suffix="M+">0</div><div class="stat-lbl">Pages vues par an</div></div>
+    <div class="hero-stat"><div class="stat-num" data-prefix="€" data-target="350" data-suffix="K">€350K</div><div class="stat-lbl">Budget média annuel</div></div>
+    <div class="hero-stat"><div class="stat-num" data-target="7">7</div><div class="stat-lbl">Pays</div></div>
+    <div class="hero-stat"><div class="stat-num" data-target="20" data-suffix="+">20+</div><div class="stat-lbl">Certifications</div></div>
+    <div class="hero-stat"><div class="stat-num" data-prefix="$" data-target="300" data-suffix="K">$300K</div><div class="stat-lbl">Dépenses pub, une campagne</div></div>
+    <div class="hero-stat"><div class="stat-num" data-target="22" data-suffix="M+">22M+</div><div class="stat-lbl">Portée unique</div></div>
+    <div class="hero-stat"><div class="stat-num">4.7M</div><div class="stat-lbl">Pages vues par mois, oct. 2013</div></div>
   </div>
 </header>
 
 <!-- ABOUT -->
 <section class="about-section" id="about">
-  <div class="section-kicker reveal">01 — À propos</div>
+  <div class="section-kicker reveal">À propos</div>
   <h2 class="reveal">Who I <em>am</em></h2>
   <div class="about-grid">
     <div class="reveal">
@@ -382,7 +459,7 @@ footer div{font-family:var(--mono);font-size:0.58rem;letter-spacing:0.1em}
 <section class="work-section" id="work" style="padding:0" aria-label="Case studies">
   <div class="work-header">
     <div>
-      <div class="section-kicker">02 — Travaux sélectionnés</div>
+      <div class="section-kicker">Travaux sélectionnés</div>
       <h2>Études de cas</h2>
     </div>
     <div class="slider-controls">
@@ -411,7 +488,7 @@ footer div{font-family:var(--mono);font-size:0.58rem;letter-spacing:0.1em}
         <div class="slide-sidebar">
           <div><p class="results-title">Results</p>
             <div class="result-item"><div class="result-num">30x+</div><div class="result-label">Monthly pageview growth per market, Feb to Oct 2013</div></div>
-            <div class="result-item"><div class="result-num">30M+</div><div class="result-label">Pageviews per year</div></div>
+            <div class="result-item"><div class="result-num">4.7M</div><div class="result-label">Monthly pageviews, Oct 2013</div></div>
             <div class="result-item"><div class="result-num">€350K</div><div class="result-label">Annual media budget, TV and online</div></div>
           </div>
           <div><p class="skills-title">Demonstrates</p>
@@ -429,7 +506,7 @@ footer div{font-family:var(--mono);font-size:0.58rem;letter-spacing:0.1em}
         <div class="slide-main">
           <div class="slide-meta"><span class="slide-tag">Financial product design</span><span class="slide-tag">Customer analytics</span><span class="slide-tag">Regulated environment</span><span class="slide-tag">2015–2016</span></div>
           <h3 class="slide-title">Moza Banco — Product Design &amp; Customer Intelligence in Banking</h3>
-          <p class="slide-intro">Full-time Marketing Officer at one of Mozambique's established commercial banks, reporting to the administration. Four mandates across product, analytics and agency oversight, all inside a regulated financial environment.</p>
+          <p class="slide-intro">Full-time product development and digital projects role at one of Mozambique's established commercial banks, reporting to the administration. Four mandates across product, analytics and agency oversight, all inside a regulated financial environment.</p>
           <p class="slide-stl">What I did</p>
           <div class="slide-body">
             <p><strong style="color:rgba(255,255,255,0.75);font-weight:400;">PreBank mobile banking app:</strong> Sole product lead for a board-sponsored app (iOS, Android, Windows Phone and a web admin) built with an external studio. Demo delivered to the board in under three months, for under $50K.</p>
@@ -548,22 +625,22 @@ footer div{font-family:var(--mono);font-size:0.58rem;letter-spacing:0.1em}
 
 <!-- EXPERIENCE -->
 <section class="exp-section" id="experience">
-  <div class="section-kicker reveal">03 — Expérience</div>
+  <div class="section-kicker reveal">Expérience</div>
   <h2 class="reveal" style="color:#fff">Parcours <em style="color:rgba(255,255,255,0.35)">professionnel</em></h2>
   <ul class="tl-list" id="tlList">
     <div class="tl-line" id="tlLine"></div>
     <li class="tl-item"><div class="tl-dot"></div><div class="tl-period">Jun 2024<br>Present</div><div><div class="tl-role">Operations Employee (transitional role)</div><div class="tl-org">Toyota Europe · Diest, Belgium</div><div class="tl-desc">Transitional role since relocating to Belgium, alongside Crossmedia and a focused search for digital and IT project roles.</div></div></li>
     <li class="tl-item"><div class="tl-dot"></div><div class="tl-period">Aug 2014<br>Present</div><div><div class="tl-role">Founder &amp; Managing Consultant</div><div class="tl-org">Crossmedia · Europe &amp; Africa (7 countries)</div><div class="tl-desc">Registered digital delivery consultancy, founded in Mozambique in 2014. Clients have included Vodafone, Pernod Ricard, Massmart/Walmart Group, Byron Hamburgers and a Washington DC political strategy firm. Up to six concurrent projects at peak.</div></div></li>
     <li class="tl-item"><div class="tl-dot"></div><div class="tl-period">Nov 2021<br>Apr 2023</div><div><div class="tl-role">Team Leader, Meta AR/VR Hardware Support</div><div class="tl-org">Teleperformance · Lisbon, Portugal</div><div class="tl-desc">Led a team of 15–20 agents providing hardware support for Meta Quest products in a SLA-controlled, compliance-driven environment. Full accountability for KPI performance, quality governance, structured coaching, and corrective action. Promoted from specialist to team leader within the engagement.</div></div></li>
-    <li class="tl-item"><div class="tl-dot"></div><div class="tl-period">Oct 2015<br>Aug 2016</div><div><div class="tl-role">Marketing Officer</div><div class="tl-org">Moza Banco · Maputo, Mozambique</div><div class="tl-desc">Full-time role at Moza Banco, reporting directly to the administration. Sole product lead for the PreBank mobile banking app, taken to a board demo in under three months. Credit-card insurance product for 1,763 accounts across three tiers. Operational survey across 30+ branches. Independent review of the bank's digital agency.</div></div></li>
-    <li class="tl-item"><div class="tl-dot"></div><div class="tl-period">2013<br>Jul 2014</div><div><div class="tl-role">Product Manager, Angola &amp; Mozambique</div><div class="tl-org">OLX / FixeAds (Naspers Group) · Lisbon, Portugal</div><div class="tl-desc">Owned OLX in Angola and Mozambique from Lisbon, coordinating product, IT, marketing and customer care. Both markets reached leadership by August 2013. €350K annual media budget across TV and online.</div></div></li>
+    <li class="tl-item"><div class="tl-dot"></div><div class="tl-period">Sep 2015<br>Aug 2016</div><div><div class="tl-role">Product Development &amp; Digital Projects</div><div class="tl-org">Moza Banco · Maputo, Mozambique</div><div class="tl-desc">Full-time role at Moza Banco, reporting directly to the administration. Sole product lead for the PreBank mobile banking app, taken to a board demo in under three months. Credit-card insurance product for 1,763 accounts across three tiers. Operational survey across 30+ branches. Independent review of the bank's digital agency.</div></div></li>
+    <li class="tl-item"><div class="tl-dot"></div><div class="tl-period">May 2013<br>Aug 2014</div><div><div class="tl-role">Product &amp; Project Manager, Angola &amp; Mozambique</div><div class="tl-org">OLX / FixeAds (Naspers Group) · Lisbon, Portugal</div><div class="tl-desc">Owned OLX in Angola and Mozambique from Lisbon, coordinating product, IT, marketing and customer care. Both markets reached leadership by August 2013. €350K annual media budget across TV and online.</div></div></li>
     <li class="tl-item"><div class="tl-dot"></div><div class="tl-period">Jun 2007<br>Jul 2010</div><div><div class="tl-role">Team Leader — Direct Marketing</div><div class="tl-org">Yourvoice Contact Solutions · Lisbon, Portugal</div><div class="tl-desc">Direct marketing team leadership. CRM strategy and database management (Siebel CRM). Team coaching and backoffice coordination across multiple client accounts.</div></div></li>
   </ul>
 </section>
 
 <!-- CREDENTIALS -->
 <section class="creds-section" id="credentials">
-  <div class="section-kicker reveal">04 — Formations</div>
+  <div class="section-kicker reveal">Formations</div>
   <h2 class="reveal">Formation &amp; <em>certifications</em></h2>
   <div class="edu-grid reveal">
     <div class="edu-cell"><div class="edu-deg">MSc in Marketing</div><div class="edu-school">Universidade Lusófona, Lisbon</div><div class="edu-year">2012</div></div>
@@ -598,7 +675,7 @@ footer div{font-family:var(--mono);font-size:0.58rem;letter-spacing:0.1em}
 <!-- CONTACT -->
 <section class="contact-section" id="contact">
   <div class="contact-inner">
-    <div class="section-kicker reveal" style="color:rgba(255,255,255,0.3)"><span style="display:block;width:20px;height:1px;background:rgba(255,255,255,0.3);flex-shrink:0"></span>05 — Contact</div>
+    <div class="section-kicker reveal" style="color:rgba(255,255,255,0.3)"><span style="display:block;width:20px;height:1px;background:rgba(255,255,255,0.3);flex-shrink:0"></span>Contact</div>
     <h2 class="reveal" style="color:#fff;margin-top:0.75rem;margin-bottom:3.5rem">Me <em style="color:rgba(255,255,255,0.3)">contacter</em></h2>
     <div class="contact-grid">
       <div class="reveal">
@@ -626,6 +703,8 @@ footer div{font-family:var(--mono);font-size:0.58rem;letter-spacing:0.1em}
 </footer>
 
 <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const floatCv = document.querySelector('.float-cv');
 // ── NAV ──────────────────────────────────────────────────────
 const nav = document.getElementById('nav');
 const heroEl = document.querySelector('.hero');
@@ -641,9 +720,11 @@ function updateNav() {
   if (heroBottom <= 60) {
     nav.classList.remove('at-dark');
     nav.classList.add('scrolled');
+    floatCv.classList.remove('is-hidden');
   } else {
     nav.classList.add('at-dark');
     nav.classList.remove('scrolled');
+    floatCv.classList.add('is-hidden');
   }
 }
 window.addEventListener('scroll', updateNav, {passive: true});
@@ -663,7 +744,7 @@ window.addEventListener('load', () => {
 
   // Counter animation
   const statNums = document.querySelectorAll('.stat-num[data-target]');
-  statNums.forEach((el, i) => {
+  if (!reduceMotion) statNums.forEach((el, i) => {
     const target = parseInt(el.dataset.target);
     const suffix = el.dataset.suffix || '';
     const prefix = el.dataset.prefix || '';
@@ -686,8 +767,8 @@ window.addEventListener('load', () => {
 const burger = document.getElementById('burgerBtn');
 const sideMenu = document.getElementById('sideMenu');
 const sideOverlay = document.getElementById('sideOverlay');
-function openSide(){sideMenu.classList.add('open');sideOverlay.classList.add('open');burger.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';}
-function closeSide(){sideMenu.classList.remove('open');sideOverlay.classList.remove('open');burger.setAttribute('aria-expanded','false');document.body.style.overflow='';}
+function openSide(){sideMenu.classList.add('open');sideMenu.setAttribute('aria-hidden','false');sideMenu.inert=false;setTimeout(()=>document.getElementById('sideClose').focus(),50);sideOverlay.classList.add('open');burger.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';}
+function closeSide(){const wasOpen=sideMenu.classList.contains('open');sideMenu.classList.remove('open');sideMenu.setAttribute('aria-hidden','true');sideMenu.inert=true;if(wasOpen)burger.focus();sideOverlay.classList.remove('open');burger.setAttribute('aria-expanded','false');document.body.style.overflow='';}
 burger.addEventListener('click', () => sideMenu.classList.contains('open') ? closeSide() : openSide());
 document.getElementById('sideClose').addEventListener('click', closeSide);
 document.addEventListener('keydown', e => { if(e.key === 'Escape') closeSide(); });
@@ -700,7 +781,9 @@ const slides = document.querySelectorAll('.slide');
 let cur = 0;
 
 slides.forEach((_, i) => {
-  const d = document.createElement('div');
+  const d = document.createElement('button');
+  d.type = 'button';
+  d.setAttribute('aria-label', (slides[i].dataset.title || ('Case ' + (i + 1))));
   d.className = 'slider-dot' + (i === 0 ? ' active' : '');
   d.addEventListener('click', () => goTo(i));
   dotsEl.appendChild(d);
@@ -719,7 +802,7 @@ function setTitle(idx) {
 function goTo(idx) {
   cur = idx;
   const slideW = slides[0].offsetWidth + 3;
-  wrap.scrollTo({left: idx * slideW, behavior: 'smooth'});
+  wrap.scrollTo({left: idx * slideW, behavior: reduceMotion ? 'auto' : 'smooth'});
   document.querySelectorAll('.slider-dot').forEach((d, i) => d.classList.toggle('active', i === idx));
   setTitle(idx);
 }
@@ -751,7 +834,7 @@ wrap.addEventListener('touchend', e => {
 setTitle(0);
 
 // ── AUTO-ROTATE ──────────────────────────────────────────────
-let autoRotate = true;
+let autoRotate = false; // no auto-advance: content shouldn't move while people read
 let autoTimer = setInterval(() => {
   if (autoRotate) goTo((cur + 1) % slides.length);
 }, 4000);
