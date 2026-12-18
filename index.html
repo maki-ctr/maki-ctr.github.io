@@ -1,58 +1,233 @@
-<!doctype html>
-<html lang="en" data-type="service" data-radius="soft" data-buttons="block" data-motion>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Malick Manso: digital and IT project manager in Belgium</title>
+<title>Malick Manso | Digital &amp; IT Project Manager | Belgium</title>
 <meta name="description" content="Belgium-based Digital &amp; IT Project Manager and Product Owner. Web and mobile delivery in banking, online marketplaces and telecoms across 7 countries. PRINCE2 7 Foundation and PSPO I. EU citizen.">
 <meta name="author" content="Malick Manso">
-<meta property="og:type" content="profile">
-<meta property="og:title" content="Malick Manso: digital and IT project manager in Belgium">
-<meta property="og:description" content="Belgium-based Digital &amp; IT Project Manager and Product Owner. Web and mobile delivery in banking, online marketplaces and telecoms across 7 countries. PRINCE2 7 Foundation and PSPO I. EU citizen.">
-<meta property="og:image" content="https://malickmanso.com/share.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:,">
-<meta name="theme-color" content="#ffffff">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#F4F5F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111A2B" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://malickmanso.com/">
 <link rel="alternate" hreflang="en" href="https://malickmanso.com/">
 <link rel="alternate" hreflang="fr" href="https://malickmanso.com/fr.html">
 <link rel="alternate" hreflang="nl" href="https://malickmanso.com/nl.html">
-<meta name="site-kind" content="other">
-<meta name="page-type" content="service">
+<link rel="alternate" hreflang="x-default" href="https://malickmanso.com/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Malick Manso | Digital &amp; IT Project Manager | Belgium">
+<meta property="og:description" content="Belgium-based Digital &amp; IT Project Manager and Product Owner. Web and mobile delivery in banking, online marketplaces and telecoms across 7 countries. PRINCE2 7 Foundation and PSPO I. EU citizen.">
+<meta property="og:url" content="https://malickmanso.com/">
+<link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400..700&family=Libre+Franklin:wght@400..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/system.css">
-<link rel="stylesheet" href="assets/ui/cards.css">
-<link rel="stylesheet" href="assets/motion/motion.css">
-<link rel="stylesheet" href="assets/layout/layout.css">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&amp;display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Malick Manso","url":"https://malickmanso.com/","jobTitle":"Digital & IT Project Manager, Product Owner","address":{"@type":"PostalAddress","addressLocality":"Sint-Truiden","addressCountry":"BE"},"sameAs":["https://linkedin.com/in/malickmanso"],"knowsLanguage":["en","pt","fr","nl"],"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"PRINCE2 7 Foundation","recognizedBy":{"@type":"Organization","name":"PeopleCert"}},{"@type":"EducationalOccupationalCredential","name":"Professional Scrum Product Owner I","recognizedBy":{"@type":"Organization","name":"Scrum.org"}}]}</script>
 <style>
-:root {
-  --p-bg: #ffffff; --p-surface: #f3f5f8; --p-ink: #14171f; --p-muted: #6b6d73;
-  --p-accent: #1f3864; --p-accent-ink: #ffffff; --p-action: #1f3864; --p-action-ink: #ffffff;
-  --p-inv-bg: #14171f; --p-inv-surface: #21242c; --p-inv-ink: #ffffff; --p-inv-muted: #9c9ea2;
-  --p-inv-accent: #ffffff; --p-inv-accent-ink: #14171f; --p-inv-action: #ffffff; --p-inv-action-ink: #14171f;
-  --font-display: "Source Serif 4", Georgia, serif;
-  --font-text: "Libre Franklin", system-ui, sans-serif;
-  --display-weight: 400;
-  --display-tracking: -0.02em;
-  --display-tracking-xl: -0.026em;
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:72px}
+body{margin:0;background:var(--canvas);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+:root{
+  --canvas:#FFFFFF;--grouped:#F4F5F7;--elevated:#FFFFFF;--band:#0E1B33;--band-2:#0A1527;
+  --ink:#0F1A2E;--ink-2:#4A5568;--navy:#1F3864;--blue:#2868A6;--tint:#E6EEF8;--gold:#C9A227;--rule:#E3E6EB;
+  --fill:#1F3864;--on-fill:#FFFFFF;--bar:rgba(244,245,247,.78);
+  --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
+  --sans:-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  --r-sm:10px;--r-md:14px;--r-lg:20px;--wrap:1160px;--pad:clamp(20px,5vw,48px);
+  --ease:cubic-bezier(.2,.8,.2,1);
 }
-/* page CSS, inside visuals only: the press pages stacked in their frame, the certificate in its frame */
-.rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); }
-#work { --hm: 2; }
-#experience, #credentials { --hm: 2; }
-@media (min-width: 640px) and (max-width: 1279px) { #work { --h: 2; } }
-@media (max-width: 1023px) { #credentials .cert img { aspect-ratio: 16 / 7; object-fit: cover; object-position: 50% 0; } }
-#work .press { display: grid; gap: var(--s-4); align-content: start; margin: 0; }
-#work .press img { display: block; width: 100%; height: auto; border-radius: var(--r-md); border: 1px solid var(--line); }
-#credentials .cert { margin: 0; }
-#credentials .cert img { display: block; width: 100%; height: auto; border-radius: var(--r-md); border: 1px solid var(--line); }
+@media (prefers-color-scheme:dark){:root{
+  --canvas:#0B1220;--grouped:#111A2B;--elevated:#172338;--band:#081022;--band-2:#050B18;
+  --ink:#EEF2F7;--ink-2:#A9B4C4;--navy:#A9C6EC;--blue:#8DB9EA;--tint:#1C2D47;--rule:#24324A;
+  --fill:#DCE8F7;--on-fill:#0B1220;--bar:rgba(17,26,43,.78);color-scheme:dark}}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+img,svg{display:block}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:12px;top:-60px;z-index:400;background:var(--fill);color:var(--on-fill);padding:10px 16px;border-radius:var(--r-sm);font-weight:600}
+.skip:focus{top:12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Bar */
+.bar{position:sticky;top:0;z-index:200;background:var(--bar);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid transparent;transition:border-color .2s}
+.bar.is-scrolled{border-color:var(--rule)}
+.bar-in{display:flex;align-items:center;gap:20px;height:60px}
+.brand{display:inline-flex;align-items:center;gap:10px;color:var(--ink);font-weight:600;font-size:16px;min-height:44px}
+.brand:hover{text-decoration:none}
+.mark{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,#1F3864,#2E75B6);position:relative;display:grid;place-items:center;color:#fff;font:400 17px/1 var(--serif)}
+.mark::after{content:"";position:absolute;left:8px;right:8px;bottom:4px;height:2px;border-radius:2px;background:var(--gold)}
+.links{display:none;margin-left:auto;gap:2px}
+.links a{color:var(--ink-2);font-size:15px;font-weight:500;padding:0 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:var(--r-sm)}
+.links a:hover{color:var(--ink);text-decoration:none;background:color-mix(in srgb,var(--ink) 6%,transparent)}
+.links a[aria-current]{color:var(--ink)}
+.bar-end{display:flex;align-items:center;gap:6px;margin-left:auto}
+.langs{display:flex}
+.langs a{color:var(--ink-2);font-size:14px;font-weight:500;min-width:36px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:var(--r-sm)}
+.langs a[aria-current]{color:var(--ink);font-weight:700}
+.langs a:hover{text-decoration:none;color:var(--ink)}
+.menu-btn{width:44px;height:44px;border:0;background:transparent;color:var(--ink);border-radius:var(--r-sm);cursor:pointer;display:grid;place-items:center}
+.menu-btn svg{width:22px;height:22px}
+.bar .pill{display:none}
+.menu-btn{margin-right:-10px}
+@media (min-width:1024px){.links{display:flex}.links+.bar-end{margin-left:8px}.menu-btn{display:none}.bar .pill{display:inline-flex}}
+
+/* Buttons */
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:980px;font:600 17px/1 var(--sans);border:0;cursor:pointer;transition:background-color .15s,transform 80ms var(--ease)}
+.pill:hover{text-decoration:none}
+.pill:active{transform:scale(.97)}
+.pill .ico{width:18px;height:18px;margin-left:-4px}
+.pill-fill{background:var(--fill);color:var(--on-fill)}
+.pill-fill:hover{background:color-mix(in srgb,var(--fill) 88%,#000)}
+.pill-tint{background:var(--tint);color:var(--navy)}
+.pill-tint:hover{background:color-mix(in srgb,var(--tint) 90%,var(--navy))}
+.pill-s{min-height:36px;padding:0 16px;font-size:15px}
+.text-link{font-weight:600;min-height:44px;display:inline-flex;align-items:center;padding:0 6px}
+
+/* Hero */
+.hero{background:var(--grouped);padding:clamp(40px,7vw,88px) 0 40px}
+.hero-grid{display:grid;gap:40px}
+@media (min-width:960px){.hero-grid{grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:56px;align-items:center}}
+.name{font:400 clamp(3rem,7.2vw,5.6rem)/.95 var(--serif);letter-spacing:-.02em;margin:0 0 18px;color:var(--ink)}
+.role{font-size:clamp(1.3rem,2.2vw,1.65rem);line-height:1.25;font-weight:600;letter-spacing:-.012em;color:var(--navy);margin:0;max-width:30ch}
+.lede{font-size:1.1875rem;line-height:1.6;color:var(--ink-2);margin:20px 0 28px;max-width:52ch}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.note{font-size:14px;color:var(--ink-2);margin:12px 0 0}
+.record{background:var(--elevated);border-radius:var(--r-lg);box-shadow:0 1px 2px rgba(15,26,46,.06),0 12px 32px -12px rgba(15,26,46,.12);overflow:hidden}
+.record h2{font:600 15px/1.3 var(--sans);margin:0;padding:18px 20px 10px;color:var(--ink)}
+.record dl{margin:0}
+.record .row{display:grid;grid-template-columns:128px 1fr;gap:12px;padding:12px 20px;position:relative}
+.record .row::before{content:"";position:absolute;left:20px;right:0;top:0;height:1px;background:var(--rule)}
+.record dt{font-size:15px;color:var(--ink-2)}
+.record dd{margin:0;font-size:15px;font-weight:500;color:var(--ink);line-height:1.45}
+@media (max-width:420px){.record .row{grid-template-columns:1fr;gap:2px}}
+@media (prefers-reduced-motion:no-preference){
+  .record .row{animation:rowIn .32s var(--ease) backwards;animation-delay:calc(var(--i)*55ms + 120ms)}
+  @keyframes rowIn{from{opacity:0;transform:translateY(4px)}}
+}
+.figures{list-style:none;margin:clamp(40px,6vw,64px) 0 0;padding:28px 0 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:repeat(2,1fr);gap:24px 20px}
+@media (min-width:640px){.figures{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:1100px){.figures{grid-template-columns:repeat(6,auto);justify-content:space-between;gap:24px 28px}.figures strong{font-size:2.1rem}}
+.figures strong{display:block;white-space:nowrap;font:400 clamp(1.9rem,3vw,2.4rem)/1 var(--serif);letter-spacing:-.01em;color:var(--ink);font-variant-numeric:lining-nums}
+.figures span{display:block;font-size:14px;line-height:1.4;color:var(--ink-2);margin-top:6px;max-width:20ch}
+
+/* Sections */
+.sec{padding:clamp(64px,9vw,112px) 0}
+.sec-grouped{background:var(--grouped)}
+.h2{font:400 clamp(2.2rem,4.2vw,3.25rem)/1.05 var(--serif);letter-spacing:-.015em;margin:0 0 clamp(28px,4vw,48px);color:var(--ink)}
+
+/* About */
+.about{display:grid;gap:40px}
+@media (min-width:960px){.about{grid-template-columns:minmax(0,1fr) 340px;gap:72px}}
+.about-body p{font-size:1.125rem;line-height:1.7;margin:0 0 18px;max-width:62ch}
+.about-body p:first-child{font-size:1.3rem;line-height:1.55;color:var(--ink);font-weight:500;letter-spacing:-.005em}
+.group{background:var(--grouped);border-radius:var(--r-md);margin:0 0 20px;overflow:hidden}
+.group h3{font:600 15px/1.3 var(--sans);margin:0;padding:14px 18px 8px;color:var(--ink)}
+.group .row{display:flex;justify-content:space-between;gap:16px;padding:11px 18px;position:relative;font-size:15px}
+.group .row::before{content:"";position:absolute;left:18px;right:0;top:0;height:1px;background:var(--rule)}
+.group .row span:last-child{color:var(--ink-2);text-align:right}
+.group p.row{display:block;margin:0;color:var(--ink);line-height:1.5}
+
+/* Work */
+.work{display:grid;gap:0}
+@media (min-width:1024px){.work{grid-template-columns:220px minmax(0,1fr);gap:64px}}
+.case-index{display:none}
+@media (min-width:1024px){.case-index{display:block;position:sticky;top:96px;align-self:start}}
+.case-index ul{list-style:none;margin:0;padding:0;border-left:1px solid var(--rule)}
+.case-index a{display:flex;align-items:center;min-height:40px;padding:0 0 0 16px;margin-left:-1px;border-left:2px solid transparent;color:var(--ink-2);font-size:15px;font-weight:500}
+.case-index a:hover{color:var(--ink);text-decoration:none}
+.case-index a[aria-current]{color:var(--navy);border-color:var(--navy)}
+.case{padding:36px 0;border-top:1px solid var(--rule)}
+.case:first-child{border-top:0;padding-top:0}
+.case-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;font-size:15px}
+.case-org{font-weight:600;color:var(--navy);margin:0}
+.case-when{color:var(--ink-2);margin:0}
+.case h3{font-size:clamp(1.35rem,2.2vw,1.6rem);line-height:1.25;font-weight:600;letter-spacing:-.012em;margin:8px 0 14px;max-width:34ch}
+.case-intro{color:var(--ink-2);margin:0;max-width:66ch;font-size:1.0625rem}
+.case-figs{list-style:none;padding:0;margin:24px 0 8px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 24px}
+@media (min-width:640px){.case-figs{display:flex;flex-wrap:wrap;gap:20px 36px}}
+.case-figs li{max-width:22ch}
+.case-figs strong{display:block;font:400 2rem/1 var(--serif);color:var(--ink)}
+.case-figs span{display:block;font-size:14px;line-height:1.4;color:var(--ink-2);margin-top:6px}
+.more summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;color:var(--blue);border-radius:var(--r-sm)}
+.more summary::-webkit-details-marker{display:none}
+.more summary .chev{width:9px;height:15px;transition:transform .2s var(--ease)}
+.more[open] summary .chev{transform:rotate(90deg)}
+.more-body{padding:8px 0 4px;max-width:66ch}
+.more-body p{margin:0 0 14px}
+.more-body strong{font-weight:600}
+.shows{margin:18px 0 0;font-size:15px;color:var(--ink-2)}
+.shows b{display:block;color:var(--ink);font-weight:600;margin-bottom:4px}
+.shows ul{margin:0;padding-left:18px}
+
+/* Experience */
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;gap:4px 32px;padding:24px 0;border-top:1px solid var(--rule)}
+.tl li:first-child{border-top:0;padding-top:0}
+@media (min-width:768px){.tl li{grid-template-columns:170px minmax(0,1fr)}}
+.tl-when{font-size:15px;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.tl-role{font-size:1.1875rem;font-weight:600;letter-spacing:-.008em;margin:0}
+.tl-org{font-size:15px;color:var(--navy);font-weight:500;margin:2px 0 8px}
+.tl-desc{color:var(--ink-2);margin:0;max-width:66ch;font-size:1rem}
+
+/* Credentials */
+.creds{display:grid;gap:20px}
+@media (min-width:900px){.creds{grid-template-columns:1fr 1fr}}
+.group .item{padding:12px 18px;position:relative}
+.group .item::before{content:"";position:absolute;left:18px;right:0;top:0;height:1px;background:var(--rule)}
+.item-name{display:block;font-weight:500;line-height:1.4}
+.item-meta{display:block;font-size:14px;color:var(--ink-2);margin-top:2px}
+.more-creds{margin-top:12px}
+.cred-list{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:0 32px}
+@media (min-width:700px){.cred-list{grid-template-columns:1fr 1fr}}
+@media (min-width:1100px){.cred-list{grid-template-columns:1fr 1fr 1fr}}
+.cred-list li{padding:12px 0;border-top:1px solid var(--rule)}
+
+/* Contact */
+.contact{background:var(--band);color:#fff}
+.contact .h2{color:#fff}
+.contact-grid{display:grid;gap:40px}
+@media (min-width:960px){.contact-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:start}}
+.statement{font-size:clamp(1.3rem,2.2vw,1.6rem);line-height:1.35;font-weight:600;letter-spacing:-.01em;margin:0 0 14px;max-width:30ch}
+.contact-sub{color:rgba(255,255,255,.8);margin:0 0 28px;max-width:52ch}
+.contact .pill-fill{background:#fff;color:#0E1B33}
+.contact .pill-fill:hover{background:#E6EEF8}
+.contact .pill-tint{background:rgba(255,255,255,.12);color:#fff}
+.contact .pill-tint:hover{background:rgba(255,255,255,.2)}
+.contact .note{color:rgba(255,255,255,.72)}
+.contact a:focus-visible{outline-color:#9DC3EE}
+.reach{background:rgba(255,255,255,.07);border-radius:var(--r-lg);overflow:hidden}
+.contact-link{display:grid;grid-template-columns:84px minmax(0,1fr) auto;align-items:center;gap:12px;min-height:60px;padding:0 20px;color:#fff;position:relative}
+.contact-link+.contact-link::before{content:"";position:absolute;left:20px;right:0;top:0;height:1px;background:rgba(255,255,255,.12)}
+.contact-link:hover{text-decoration:none;background:rgba(255,255,255,.05)}
+.contact-lbl{font-size:15px;color:rgba(255,255,255,.72)}
+.contact-val{font-size:17px;font-weight:500;overflow-wrap:anywhere}
+.contact-link .chev{width:8px;height:14px;color:rgba(255,255,255,.5)}
+footer{background:var(--band-2);color:rgba(255,255,255,.72);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding-top:22px;padding-bottom:22px}
+
+/* Phone CV button */
+.float-cv{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:150;box-shadow:0 8px 24px -8px rgba(15,26,46,.45);transition:opacity .2s,transform .2s var(--ease)}
+.float-cv[hidden]{display:inline-flex;opacity:0;pointer-events:none;transform:translateY(8px)}
+@media (min-width:1024px){.float-cv{display:none!important}}
+
+/* Menu sheet */
+.sheet{position:fixed;inset:0 0 0 auto;width:min(340px,88vw);background:var(--canvas);z-index:310;transform:translateX(100%);transition:transform .28s var(--ease),visibility .28s;display:flex;flex-direction:column;padding:12px 20px calc(20px + env(safe-area-inset-bottom));visibility:hidden}
+.sheet.open{transform:none;visibility:visible;box-shadow:-12px 0 40px -20px rgba(0,0,0,.4)}
+.sheet-close{align-self:flex-end;width:44px;height:44px;border:0;border-radius:50%;background:var(--grouped);color:var(--ink);font-size:20px;cursor:pointer}
+.sheet nav{display:flex;flex-direction:column;margin-top:8px}
+.sheet nav a{color:var(--ink);font-size:1.375rem;font-weight:600;letter-spacing:-.01em;min-height:56px;display:flex;align-items:center;border-bottom:1px solid var(--rule)}
+.sheet nav a:hover{text-decoration:none;color:var(--navy)}
+.sheet-foot{margin-top:auto;display:grid;gap:10px}
+.sheet-foot .langs{justify-content:center}
+.scrim{position:fixed;inset:0;background:rgba(10,18,32,.4);z-index:300;opacity:0;pointer-events:none;transition:opacity .25s}
+.scrim.open{opacity:1;pointer-events:auto}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation:none!important}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media print{.bar,.float-cv,.sheet,.scrim,.case-index{display:none!important}.more-body{display:block}.contact{background:#fff;color:#000}}
 </style>
-<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
-<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
-<link rel="modulepreload" href="assets/moments/moments.js">
-<link rel="modulepreload" href="assets/moments/lib.js">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-M7XW049P23"></script>
 <script>
@@ -63,112 +238,121 @@
 </script>
 </head>
 <body>
-<!-- type: service
-     deal: hero split, nav nav-centre, close close-type, footer footer-columns, rhythm space, buttons block, mark wordmark (client's choice), grounds none
-     moments: word-highlight (#about), photo-chapters (#products) -->
-<header class="nav nav--centre">
-  <div class="wrap nav__bar">
-    <a class="skip-link" href="#top">Skip to content</a>
-    <a class="nav__logo" href="#top">Malick Manso</a>
-    <nav class="nav__links" aria-label="Main"><div class="nav__item"><a class="nav__link" href="#products">Products</a></div><div class="nav__item"><a class="nav__link" href="#work">Cases</a></div><div class="nav__item"><a class="nav__link" href="#experience">Experience</a></div><div class="nav__item"><a class="nav__link" href="#credentials">Credentials</a></div></nav>
-    <div class="nav__actions"><a class="nav__link" href="nl.html" hreflang="nl" lang="nl">NL</a><a class="nav__link" href="fr.html" hreflang="fr" lang="fr">FR</a><a class="btn btn--primary" href="malick-manso-cv.pdf" download>Download PM CV</a></div>
-    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
-  </div>
-</header>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar" id="bar"><div class="wrap bar-in">
+<a class="brand" href="#top">Malick Manso</a>
+<nav class="links" aria-label="Menu"><a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav>
+<div class="bar-end"><nav class="langs" aria-label="Language"><a href="index.html" hreflang="en" lang="en" aria-current="page">EN</a><a href="nl.html" hreflang="nl" lang="nl">NL</a><a href="fr.html" hreflang="fr" lang="fr">FR</a></nav>
+<a class="pill pill-fill pill-s" href="malick-manso-cv.pdf" download><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9.2M6.2 8.8 10 12.6l3.8-3.8M4 15.5h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>CV</a>
+<button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 7h16M3 15h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div>
+</div></header>
 
-<main id="top">
-  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
-    <div class="wrap"><div class="hero-text grid hero__grid">
-      <div class="hero__text span-5">
-        <h1 id="hero-h">Digital and IT project manager in Belgium</h1>
-        <p class="hero__lead">I take web, mobile and banking projects from business case to launch, with business teams, developers and outside vendors. Client work in 7 countries, now based in Sint-Truiden.</p>
-        <div class="btn-row"><a class="btn btn--primary" href="malick-manso-cv.pdf" download>Download PM CV<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="malick-manso-cv-product-owner.pdf" download>Product Owner CV</a></div>
-      </div>
-      <div class="hero__media span-6 start-7">
-        <img src="img/prince2-processes.jpg" alt="My PRINCE2 7 study tool, open on the diagram of the seven processes" width="1256" height="1432" style="--ly-pos: 50% 0%" fetchpriority="high" data-source="client" data-subject="PRINCE2 study tool">
-        <div class="ly-float">
-          <div class="ly-float__row"><span class="ly-live">Sint-Truiden, Belgium</span><span>EN, PT, FR, NL</span></div>
-          <div class="ly-float__title">EU citizen, no sponsorship needed</div>
-        </div>
-      </div>
-    </div></div>
-  </section>
+<div class="sheet" id="sheet" aria-hidden="true" inert>
+<button class="sheet-close" id="sheetClose" aria-label="Close">✕</button>
+<nav aria-label="Menu"><a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav>
+<div class="sheet-foot"><a class="pill pill-fill" href="malick-manso-cv.pdf" download><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9.2M6.2 8.8 10 12.6l3.8-3.8M4 15.5h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Project Manager CV</a><a class="pill pill-tint" href="malick-manso-cv-product-owner.pdf" download><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9.2M6.2 8.8 10 12.6l3.8-3.8M4 15.5h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Product Owner CV</a><nav class="langs" aria-label="Language"><a href="index.html" hreflang="en" lang="en" aria-current="page">EN</a><a href="nl.html" hreflang="nl" lang="nl">NL</a><a href="fr.html" hreflang="fr" lang="fr">FR</a></nav></div>
+</div>
+<div class="scrim" id="scrim"></div>
 
-  <section class="section statement" id="about" data-moment="word-highlight" aria-label="About">
-    <div class="wrap">
-      <p class="t-label">About</p>
-      <p class="mo-wh__text">I have taken a mobile banking prototype from brief to <strong>board sign-off</strong>, run two OLX marketplaces with their P&amp;L and led a support team of up to twenty. This year I shipped four products of my own.</p>
-    </div>
-  </section>
+<main id="main">
+<section class="hero" id="top"><div class="wrap">
+<div class="hero-grid">
+<div>
+<h1 class="name">Malick Manso</h1>
+<p class="role">Digital &amp; IT project manager and product owner for banking, insurance and other regulated sectors.</p>
+<p class="lede">I run digital and IT projects from business case to launch, keeping business teams, IT and vendors aligned. Delivered inside a regulated bank, for Naspers-owned OLX and for clients including Vodafone and Massmart/Walmart, across 7 countries.</p>
+<div class="actions" id="heroActions"><a class="pill pill-fill" href="malick-manso-cv.pdf" download><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9.2M6.2 8.8 10 12.6l3.8-3.8M4 15.5h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Project Manager CV</a><a class="pill pill-tint" href="malick-manso-cv-product-owner.pdf" download><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9.2M6.2 8.8 10 12.6l3.8-3.8M4 15.5h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Product Owner CV</a></div>
+<p class="note">Both CVs are PDFs in English.</p>
+</div>
+<aside class="record" aria-labelledby="rec-h"><h2 id="rec-h">At a glance</h2><dl><div class="row" style="--i:0"><dt>Based in</dt><dd>Sint-Truiden, Belgium</dd></div><div class="row" style="--i:1"><dt>Right to work</dt><dd>EU citizen, no sponsorship needed</dd></div><div class="row" style="--i:2"><dt>Languages</dt><dd>English (fluent), Portuguese (native), French (B1), Dutch (A1)</dd></div><div class="row" style="--i:3"><dt>Certified</dt><dd>PRINCE2 7 Foundation, PSPO I</dd></div><div class="row" style="--i:4"><dt>Looking for</dt><dd>PM and PO roles in Brussels, Leuven, Mechelen and Antwerp</dd></div><div class="row" style="--i:5"><dt>Available</dt><dd>Interviews now, standard notice period</dd></div></dl></aside>
+</div>
+<ul class="figures" aria-label="Key figures"><li><strong>&lt;3 months</strong><span>From banking brief to board demo</span></li><li><strong>2</strong><span>OLX marketplaces run with full P&amp;L</span></li><li><strong>6</strong><span>Client projects at once, at peak</span></li><li><strong>15–20</strong><span>People in the team I led</span></li><li><strong>7</strong><span>Countries with client work</span></li><li><strong>4.7M</strong><span>OLX pageviews a month, Oct 2013</span></li></ul>
+</div></section>
 
-  <section class="section" id="products" data-moment="photo-chapters" aria-labelledby="products-h">
-    <div class="wrap mo-ph">
-      <div class="mo-ph__head"><h2 id="products-h">Four products I built in 2026</h2><p>Each one is live. I set the scope, built them with Claude and put them on the web.</p></div>
-      <ol class="mo-ph__list"><li class="mo-ph__ch"><figure class="mo-ph__pic"><img src="img/prince2-drill.jpg" alt="The drill page of my PRINCE2 study tool, with 483 questions sorted by topic" width="1920" height="1200" style="object-position: 30% 0" loading="lazy" data-source="client" data-subject="PRINCE2 7 Foundation study tool"></figure><h3>PRINCE2 7 Foundation study tool</h3><p>483 exam-style questions, flashcards and a timed mock exam. I used it to pass the exam in December 2026; it is now open to other learners. <a class="link" href="https://prince2.malickmanso.com/">Try the study tool</a></p></li><li class="mo-ph__ch"><figure class="mo-ph__pic"><img src="img/ai-course.jpg" alt="Module 2 of my AI course for project managers, on prompts, tools and agents" width="1920" height="1200" style="object-position: 30% 0" loading="lazy" data-source="client" data-subject="AI course for project managers"></figure><h3>AI course for project managers</h3><p>Lessons, labs and an interview drill built round one fictional insurer’s complaint triage. Two of the six modules are live. <a class="link" href="https://ai.malickmanso.com/">See the AI course</a></p></li><li class="mo-ph__ch"><figure class="mo-ph__pic"><img src="img/partner-concept.jpg" alt="The first screen of my partner deal concept, with its walkthrough button and sample data" width="1920" height="1200" style="object-position: 30% 0" loading="lazy" data-source="client" data-subject="Partner deal concept"></figure><h3>Partner deal concept</h3><p>A working concept for a partner-management product, made for a Product Owner application, with fictional data and a 30-second walkthrough. <a class="link" href="https://malickmanso.com/introw/">See the concept</a></p></li><li class="mo-ph__ch"><figure class="mo-ph__pic"><img src="img/taalforge.jpg" alt="The TaalForge home screen with its lessons on Dutch for Belgian projects" width="1920" height="1200" style="object-position: 30% 0" loading="lazy" data-source="client" data-subject="TaalForge, Dutch for Belgian projects"></figure><h3>TaalForge, Dutch for Belgian projects</h3><p>Dutch lessons built round Belgian project meetings, from the kick-off to the business case, with a French track beside it.</p></li></ol>
-    </div>
-  </section>
+<section class="sec" id="about"><div class="wrap">
+<h2 class="h2">About</h2>
+<div class="about">
+<div class="about-body"><p>I'm a digital and IT project manager. I take web and mobile products from business case to launch, and I'm usually the person keeping business stakeholders, IT and external vendors on the same plan. Since 2014 I've run Crossmedia, a registered consultancy, delivering projects across seven countries.</p><p>The work has been varied: a mobile banking app taken to a board demo in under three months and a credit-card insurance product inside Moza Banco; OLX Angola and Mozambique, which reached leadership in both markets by August 2013; a digital strategy across four African markets for Vodafone; and an Italian national election campaign that reached 22M+ people in 25 days.</p><p>I hold PRINCE2 7 Foundation (PeopleCert) and Professional Scrum Product Owner I (PSPO I, Scrum.org). I have also completed courses including ITIL 4 Foundation (Logical Operations / Coursera), Google Project Management, Google Advanced Data Analytics and Agile with Atlassian Jira. Portuguese is my native language, a real asset for roles with Lusophone markets.</p></div>
+<div>
+<div class="group"><h3>Languages</h3><div class="row"><span>Portuguese</span><span>Native</span></div><div class="row"><span>English</span><span>Fluent, professional</span></div><div class="row"><span>French</span><span>B1, reactivating</span></div><div class="row"><span>Dutch</span><span>A1, learning</span></div></div>
+<div class="group"><h3>Target sectors</h3><p class="row">Banking, Insurance, Financial services, Technology, MedTech</p></div>
+</div>
+</div>
+</div></section>
 
-  <section class="section" id="work" aria-labelledby="work-h">
-    <div class="wrap grid grid--top">
-      <div class="span-6">
-        <div class="section-head"><h2 id="work-h">Projects for Moza Banco, OLX and Vodafone</h2><p>Five engagements; each one opens in full on its own page.</p></div>
-        <ul class="rows"><li><span class="rows__name"><a href="work/moza-banco.html">Moza Banco</a></span><p>Mobile banking prototype from brief to board demo in under three months, and a card insurance product for 1,763 accounts.</p><span class="rows__value">2015–2016</span></li><li><span class="rows__name"><a href="work/olx.html">OLX Angola and Mozambique</a></span><p>Both markets run from Lisbon: backlog, pricing and a €350K media budget. 4.7M pageviews a month by October 2013.</p><span class="rows__value">2013–2014</span></li><li><span class="rows__name"><a href="work/crossmedia.html">Crossmedia</a></span><p>My consultancy since 2014: up to six client projects at once in seven countries, with partner studios and agencies.</p><span class="rows__value">7 countries · since 2014</span></li><li><span class="rows__name"><a href="work/vodafone-afrimax.html">Vodafone Uganda and Afrimax</a></span><p>One digital strategy for a business product line in four African markets.</p><span class="rows__value">Africa · 2017</span></li><li><span class="rows__name"><a href="work/dieci-volte-meglio.html">Dieci Volte Meglio</a></span><p>Hired 25 days before Italy’s 2018 election to run a movement’s digital campaign; 22M+ accounts reached.</p><span class="rows__value">Italy · 2018</span></li></ul>
-      </div>
-      <figure class="press span-6 start-7">
-        <a href="https://visao.pt/lusa/2013-08-13-vendas-online-resolvem-carencia-de-grandes-lojas-em-angola-e-mocambiquef745356/" target="_blank" rel="noopener"><img src="img/press-visao.jpg" alt="Visão and Expresso pages carrying the Lusa story on OLX in Angola and Mozambique, August 2013" width="690" height="318" loading="lazy" data-source="client" data-subject="press coverage"></a>
-        <img src="img/press-expresso.jpg" alt="" width="656" height="318" loading="lazy" data-source="client" data-subject="press coverage">
-      </figure>
-    </div>
-  </section>
+<section class="sec sec-grouped" id="work"><div class="wrap">
+<h2 class="h2">Case studies</h2>
+<div class="work">
+<nav class="case-index" aria-label="Case studies"><ul><li><a href="#case-moza-banco">Moza Banco</a></li><li><a href="#case-olx">OLX / Naspers</a></li><li><a href="#case-crossmedia">Crossmedia</a></li><li><a href="#case-vodafone">Vodafone Uganda / Afrimax</a></li><li><a href="#case-dieci-volte-meglio">Dieci Volte Meglio</a></li></ul></nav>
+<div><article class="case" id="case-moza-banco"><div class="case-head"><p class="case-org">Moza Banco</p><p class="case-when">2015–2016</p></div><h3>Moza Banco — Product Design &amp; Customer Intelligence in Banking</h3><p class="case-intro">Full-time product development and digital projects role at one of Mozambique's established commercial banks, accountable to the executive sponsor on the board for its mobile banking app. Four mandates across product, analytics and agency oversight, all inside a regulated financial environment.</p><ul class="case-figs" aria-label="Results"><li><strong>1,763</strong><span>Accounts — insurance product designed</span></li><li><strong>&lt;3 mo</strong><span>PreBank, kickoff to board demo</span></li><li><strong>30+</strong><span>Branches surveyed nationally</span></li></ul><details class="more"><summary><svg class="chev" viewBox="0 0 12 20" aria-hidden="true"><path d="M3 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>What I did</summary><div class="more-body"><p><strong>PreBank mobile banking app:</strong> Sole product lead for a board-sponsored app (iOS, Android, Windows Phone and a web admin) built with an external studio. Demo delivered to the board in under three months, for under $50K.</p><p><strong>Insurance product design:</strong> Built a complete credit card insurance product for 1,763 accounts across three tiers — coverage specs, pricing model, competitive benchmarking against two providers. Ready for regulatory review.</p><p><strong>Branch survey:</strong> Designed and ran an operational survey across 30+ branches covering the full customer journey. The finding: the problem was how branch staff dealt with customers, not the products.</p><p><strong>Agency audit:</strong> Independent review of the bank's external digital agency — spend efficiency, campaign performance, ROI. Findings presented to leadership.</p><div class="shows"><b>Demonstrates</b><ul><li>Financial product design under compliance</li><li>Branch-level performance intelligence</li><li>Independent agency audit capability</li><li>Institutional stakeholder management</li></ul></div></div></details></article><article class="case" id="case-olx"><div class="case-head"><p class="case-org">OLX / Naspers</p><p class="case-when">2013–2014</p></div><h3>OLX Angola &amp; Mozambique: Owning Two Markets Through Their Rise to Leadership</h3><p class="case-intro">OLX launched in Angola and Mozambique in February 2013. I joined soon after to own both markets from Lisbon, and in August 2013 FixeAds announced leadership in both. Lusa quoted me as OLX's lead for the two countries, in a story that ran in Visão, Expresso, RTP, SAPO and Destak.</p><ul class="case-figs" aria-label="Results"><li><strong>30x+</strong><span>Monthly pageview growth per market, Feb to Oct 2013</span></li><li><strong>4.7M</strong><span>Monthly pageviews, Oct 2013</span></li><li><strong>€350K</strong><span>Annual media budget, TV and online</span></li></ul><details class="more"><summary><svg class="chev" viewBox="0 0 12 20" aria-hidden="true"><path d="M3 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>What I did</summary><div class="more-body"><p>I coordinated product, IT, marketing and customer care across both markets and owned the web and mobile journey. My market review and investment plan covered demographics, internet and mobile growth, competitors (including informal Facebook selling groups) and KPIs, and concluded that both markets could be won at low cost.</p><p>I managed a €350K annual media budget across TV and online, and helped write and produce two TV spots in Angolan, Mozambican and neutral versions, aired on RTP Internacional, national channels and SuperSport. Online, the plan was to shift spend toward Facebook's cheaper clicks to double reach at flat spend.</p><div class="shows"><b>Demonstrates</b><ul><li>Market review and investment case</li><li>Budget ownership</li><li>Cross-functional team coordination</li><li>Data-led growth strategy</li></ul></div></div></details></article><article class="case" id="case-crossmedia"><div class="case-head"><p class="case-org">Crossmedia</p><p class="case-when">7 countries · since 2014</p></div><h3>Crossmedia: A Multi-Country Digital Delivery Consultancy</h3><p class="case-intro">In August 2014 I registered Crossmedia in Mozambique and have run it since, across seven countries, with up to six concurrent projects at peak. Clients have ranged from Walmart Group subsidiaries to Washington DC political firms to UK restaurant chains.</p><ul class="case-figs" aria-label="The numbers"><li><strong>2014</strong><span>Founded, operating since</span></li><li><strong>7</strong><span>Countries, active client work</span></li><li><strong>60+</strong><span>Locations — single rebrand (Byron)</span></li><li><strong>7yr</strong><span>Longest client relationship</span></li></ul><details class="more"><summary><svg class="chev" viewBox="0 0 12 20" aria-hidden="true"><path d="M3 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Selected engagements</summary><div class="more-body"><p><strong>Byron Hamburgers (UK, 2018):</strong> Digital strategy supporting rebrand across 60+ UK locations. £28,986 spent, 61,614 engagements at 2.43% average engagement rate.</p><p><strong>Builders Warehouse / Walmart Group (Mozambique, 2017–2018):</strong> Full multi-channel store opening campaign. R100,000 ZAR annual budget. JCDecaux outdoor installation, print across two cities, Walmart TPI compliance registration.</p><p><strong>Pelcor (Portugal/UK):</strong> Seven-year client relationship: took over and fixed an agency-built Shopify store, launched the brand on Amazon UK and coordinated New York Times advertising (2018).</p><div class="shows"><b>Demonstrates</b><ul><li>Registered business ownership &amp; ops</li><li>Portfolio &amp; programme management</li><li>Multi-currency financial management</li><li>Sustained delivery since 2014</li></ul></div></div></details></article><article class="case" id="case-vodafone"><div class="case-head"><p class="case-org">Vodafone Uganda / Afrimax</p><p class="case-when">Africa · 2017</p></div><h3>Vodafone Uganda / Afrimax — 360° Strategy Across Four Markets</h3><p class="case-intro">Afrimax Group needed a comprehensive digital strategy for its NGSME product line across Uganda, Ghana, Zambia, and Cameroon simultaneously. One coherent framework, localised per market.</p><ul class="case-figs" aria-label="Results"><li><strong>4</strong><span>Countries, full strategy delivered</span></li><li><strong>618K</strong><span>Sessions audited across 10 markets</span></li><li><strong>360°</strong><span>Full channel strategy per market</span></li></ul><details class="more"><summary><svg class="chev" viewBox="0 0 12 20" aria-hidden="true"><path d="M3 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>What I did</summary><div class="more-body"><p>Started with a Google Analytics audit of the existing digital presence — 618,440 sessions across 10 markets, identifying traffic patterns, conversion gaps, and behaviour. This evidence base drove all strategic recommendations.</p><p>Full competitive landscape mapped per market. Delivered: audience segmentation, channel prioritisation, content framework, influencer recommendations, and a KPI framework mapped to business objectives.</p><div class="shows"><b>Demonstrates</b><ul><li>Regional-scale strategic thinking</li><li>Data-led recommendations from analytics</li><li>Multi-country project coordination</li><li>African digital market expertise</li></ul></div></div></details></article><article class="case" id="case-dieci-volte-meglio"><div class="case-head"><p class="case-org">Dieci Volte Meglio</p><p class="case-when">Italy · 2018</p></div><h3>Dieci Volte Meglio — Italian National Election Campaign, 2018</h3><p class="case-intro">Contracted 25 days before Italy's national legislative elections to own the digital campaign end-to-end for a political movement with 11 candidates across multiple regions. No runway. Every day mattered.</p><ul class="case-figs" aria-label="Results"><li><strong>~$300K</strong><span>Facebook paid media managed</span></li><li><strong>22M+</strong><span>Unique accounts reached</span></li><li><strong>5.8M+</strong><span>Video views</span></li><li><strong>25</strong><span>Days brief-to-election</span></li></ul><details class="more"><summary><svg class="chev" viewBox="0 0 12 20" aria-hidden="true"><path d="M3 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>What I did</summary><div class="more-body"><p>Two-phase paid media structure agreed with 202 Strategies (Washington DC). I owned the Facebook Ads account entirely: campaign architecture, audience segmentation across 11 candidates and regional constituencies, creative testing, and the digital media tracker coordinating the full team across Lisbon, Rome, and Washington DC.</p><p>Content coordination across 6 platforms, managing assets and regional candidate teams. Daily tracking reports throughout. Flew to Rome for two weeks to work in-person.</p><div class="shows"><b>Demonstrates</b><ul><li>High-pressure deadline management</li><li>Multi-country stakeholder coordination</li><li>Large-budget campaign ownership</li><li>Parachute deployment into complex projects</li></ul></div></div></details></article></div>
+</div>
+</div></section>
 
-  <section class="section" id="experience" aria-labelledby="experience-h">
-    <div class="wrap">
-      <div class="section-head"><h2 id="experience-h">Roles from Lisbon to Sint-Truiden</h2></div>
-      <div class="grid grid--top">
-        <ul class="rows span-6"><li><span class="rows__name">Operations Employee (transitional role)<small>Toyota Europe, Diest, Belgium</small></span><p>Transitional role since relocating to Belgium, alongside Crossmedia and a focused search for digital and IT project roles.</p><span class="rows__value">Jun 2024 – Present</span></li><li><span class="rows__name">Founder &amp; Managing Consultant<small>Crossmedia, Europe &amp; Africa (7 countries)</small></span><p>Registered digital delivery consultancy, founded in Mozambique in 2014.</p><span class="rows__value">Aug 2014 – Present</span></li><li><span class="rows__name">Team Leader, Meta AR/VR Hardware Support<small>Teleperformance, Lisbon, Portugal</small></span><p>Led a team of 15–20 agents providing hardware support for Meta Quest products in a SLA-controlled, compliance-driven environment.</p><span class="rows__value">Nov 2021 – Apr 2023</span></li></ul>
-        <ul class="rows span-6 start-7"><li><span class="rows__name">Product Development &amp; Digital Projects<small>Moza Banco, Maputo, Mozambique</small></span><p>Full-time role in Moza Banco's marketing department.</p><span class="rows__value">Sep 2015 – Aug 2016</span></li><li><span class="rows__name">Product &amp; Project Manager, Angola &amp; Mozambique<small>OLX / FixeAds (Naspers Group), Lisbon, Portugal</small></span><p>Owned OLX in Angola and Mozambique from Lisbon, coordinating product, IT, marketing and customer care.</p><span class="rows__value">May 2013 – Aug 2014</span></li><li><span class="rows__name">Team Leader — Direct Marketing<small>Yourvoice Contact Solutions, Lisbon, Portugal</small></span><p>Direct marketing team leadership.</p><span class="rows__value">Jun 2007 – Jul 2010</span></li></ul>
-      </div>
-    </div>
-  </section>
+<section class="sec" id="experience"><div class="wrap">
+<h2 class="h2">Career timeline</h2>
+<ol class="tl"><li><span class="tl-when">Jun 2024 – Present</span><div><h3 class="tl-role">Operations Employee (transitional role)</h3><p class="tl-org">Toyota Europe, Diest, Belgium</p><p class="tl-desc">Transitional role since relocating to Belgium, alongside Crossmedia and a focused search for digital and IT project roles.</p></div></li><li><span class="tl-when">Aug 2014 – Present</span><div><h3 class="tl-role">Founder &amp; Managing Consultant</h3><p class="tl-org">Crossmedia, Europe &amp; Africa (7 countries)</p><p class="tl-desc">Registered digital delivery consultancy, founded in Mozambique in 2014. Clients have included Vodafone, Pernod Ricard, Massmart/Walmart Group, Byron Hamburgers and a Washington DC political strategy firm. Up to six concurrent projects at peak.</p></div></li><li><span class="tl-when">Nov 2021 – Apr 2023</span><div><h3 class="tl-role">Team Leader, Meta AR/VR Hardware Support</h3><p class="tl-org">Teleperformance, Lisbon, Portugal</p><p class="tl-desc">Led a team of 15–20 agents providing hardware support for Meta Quest products in a SLA-controlled, compliance-driven environment. Full accountability for KPI performance, quality governance, structured coaching, and corrective action. Promoted from specialist to team leader within the engagement.</p></div></li><li><span class="tl-when">Sep 2015 – Aug 2016</span><div><h3 class="tl-role">Product Development &amp; Digital Projects</h3><p class="tl-org">Moza Banco, Maputo, Mozambique</p><p class="tl-desc">Full-time role in Moza Banco's marketing department. Sole product lead for the PreBank mobile banking app, taken to a board demo in under three months. Credit-card insurance product for 1,763 accounts across three tiers. Operational survey across 30+ branches. Independent review of the bank's digital agency.</p></div></li><li><span class="tl-when">May 2013 – Aug 2014</span><div><h3 class="tl-role">Product &amp; Project Manager, Angola &amp; Mozambique</h3><p class="tl-org">OLX / FixeAds (Naspers Group), Lisbon, Portugal</p><p class="tl-desc">Owned OLX in Angola and Mozambique from Lisbon, coordinating product, IT, marketing and customer care. Both markets reached leadership by August 2013. €350K annual media budget across TV and online.</p></div></li><li><span class="tl-when">Jun 2007 – Jul 2010</span><div><h3 class="tl-role">Team Leader — Direct Marketing</h3><p class="tl-org">Yourvoice Contact Solutions, Lisbon, Portugal</p><p class="tl-desc">Direct marketing team leadership. CRM strategy and database management (Siebel CRM). Team coaching and backoffice coordination across multiple client accounts.</p></div></li></ol>
+</div></section>
 
-  <section class="section" id="credentials" aria-labelledby="credentials-h">
-    <div class="wrap grid grid--top">
-      <div class="span-6">
-        <div class="section-head"><h2 id="credentials-h">PRINCE2 and PSPO I certificates</h2></div>
-        <ul class="rows"><li><span class="rows__name">PRINCE2 7 Foundation<small>PeopleCert</small></span><span class="rows__value">2026</span></li><li><span class="rows__name">Professional Scrum Product Owner I<small>Scrum.org, <a href="https://www.scrum.org/certificates/1370945" target="_blank" rel="noopener">See the PSPO I certificate</a></small></span><span class="rows__value">2026</span></li><li><span class="rows__name">MSc in Marketing<small>Universidade Lusófona, Lisbon</small></span><span class="rows__value">2012</span></li><li><span class="rows__name">BSc in Marketing, Advertising &amp; PR<small>Universidade Lusófona, Lisbon</small></span><span class="rows__value">2010</span></li><li><span class="rows__name">Postgraduate coursework in Digital Marketing &amp; Analytics<small>Nova IMS, Lisbon</small></span><span class="rows__value">2017</span></li><li><span class="rows__name">Languages<small>Portuguese native, English fluent, French B1, Dutch A1</small></span></li></ul>
-        <p>Also completed: the ITIL 4 Foundation course (Logical Operations on Coursera), Google Project Management, Google Advanced Data Analytics and Agile with Atlassian Jira.</p>
-      </div>
-      <figure class="cert span-6 start-7"><img src="img/pspo-certificate.jpg" alt="My Professional Scrum Product Owner I certificate from Scrum.org, December 2026" width="1210" height="935" loading="lazy" data-source="client" data-subject="certificate"></figure>
-    </div>
-  </section>
+<section class="sec sec-grouped" id="credentials"><div class="wrap">
+<h2 class="h2">Education &amp; qualifications</h2>
+<div class="creds">
+<div class="group" style="background:var(--elevated)"><h3>Education</h3><div class="item"><span class="item-name">MSc in Marketing</span><span class="item-meta">Universidade Lusófona, Lisbon, 2012</span></div><div class="item"><span class="item-name">BSc in Marketing, Advertising &amp; PR</span><span class="item-meta">Universidade Lusófona, Lisbon, 2010</span></div><div class="item"><span class="item-name">Postgraduate coursework in Digital Marketing &amp; Analytics</span><span class="item-meta">Nova IMS, Lisbon, 2017</span></div></div>
+<div class="group" style="background:var(--elevated)"><h3>Certifications</h3><div class="item"><span class="item-name">PRINCE2 7 Foundation</span><span class="item-meta">PeopleCert, 2026</span></div><div class="item"><span class="item-name">Professional Scrum Product Owner I (PSPO I)</span><span class="item-meta">Scrum.org, 2026</span></div></div>
+</div>
+<details class="more more-creds"><summary><svg class="chev" viewBox="0 0 12 20" aria-hidden="true"><path d="M3 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Courses and other certificates (19)</summary><ul class="cred-list"><li><span class="item-name">ITIL 4 Foundation course</span><span class="item-meta">Logical Operations / Coursera, 2026</span></li><li><span class="item-name">Agile Principles and Scrum Roles</span><span class="item-meta">Coursera, 2026</span></li><li><span class="item-name">Claude 101 and Introduction to Agent Skills</span><span class="item-meta">Anthropic, 2026</span></li><li><span class="item-name">ISO 13485:2016 — Medical Device Quality Management</span><span class="item-meta">Alison, 2026</span></li><li><span class="item-name">EU MDR 2017/745 Essentials</span><span class="item-meta">Alison, 2026</span></li><li><span class="item-name">Healthcare Data Security, Privacy &amp; Risk Management</span><span class="item-meta">Starweaver / Coursera, 2026</span></li><li><span class="item-name">Generative AI for Project Managers Specialisation</span><span class="item-meta">IBM &amp; SkillUp / Coursera, 2026</span></li><li><span class="item-name">Google AI Professional Certificate (7 courses)</span><span class="item-meta">Google / Coursera, 2026</span></li><li><span class="item-name">Agile with Atlassian Jira</span><span class="item-meta">Atlassian / Coursera, 2026</span></li><li><span class="item-name">Foundation and Potential of AI in Healthcare</span><span class="item-meta">University of Colorado, 2026</span></li><li><span class="item-name">Agentic AI and AI Agents: Primer for Leaders</span><span class="item-meta">Vanderbilt University, 2026</span></li><li><span class="item-name">AI Fluency Framework &amp; Foundations</span><span class="item-meta">Anthropic, 2026</span></li><li><span class="item-name">Google Project Management Professional Certificate</span><span class="item-meta">Google / Coursera, 2024</span></li><li><span class="item-name">Google Business Intelligence Professional Certificate</span><span class="item-meta">Google / Coursera, 2024</span></li><li><span class="item-name">Google Advanced Data Analytics Professional Certificate</span><span class="item-meta">Google / Coursera, 2026</span></li><li><span class="item-name">Google Digital Marketing &amp; E-commerce Professional Certificate</span><span class="item-meta">Google / Coursera, 2024</span></li><li><span class="item-name">AI for Product Management</span><span class="item-meta">Pendo.io, 2024</span></li><li><span class="item-name">Generative AI for Growth Marketing</span><span class="item-meta">IBM / Coursera, 2026</span></li><li><span class="item-name">Notion for Client and Project Management</span><span class="item-meta">Skillshare, 2026</span></li></ul></details>
+</div></section>
+
+<section class="sec contact" id="contact"><div class="wrap">
+<h2 class="h2">Get in touch</h2>
+<div class="contact-grid">
+<div>
+<p class="statement">Looking for a PM who delivers in complex environments and brings the evidence?</p>
+<p class="contact-sub">Looking for digital and IT project manager and product owner roles in Brussels, Mechelen, Antwerp and Leuven. Available for interviews now.</p>
+<div class="actions"><a class="pill pill-fill" href="malick-manso-cv.pdf" download><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9.2M6.2 8.8 10 12.6l3.8-3.8M4 15.5h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Project Manager CV</a><a class="pill pill-tint" href="malick-manso-cv-product-owner.pdf" download><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9.2M6.2 8.8 10 12.6l3.8-3.8M4 15.5h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Product Owner CV</a></div>
+<p class="note">Both CVs are PDFs in English.</p>
+</div>
+<div class="reach"><a class="contact-link" href="/cdn-cgi/l/email-protection#553834393c363e38343b263a153238343c397b363a38"><span class="contact-lbl">Email</span><span class="contact-val"><span class="__cf_email__" data-cfemail="345955585d575f59555a475b745359555d581a575b59">[email&#160;protected]</span></span><svg class="chev" viewBox="0 0 12 20" aria-hidden="true"><path d="M3 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="contact-link" href="https://linkedin.com/in/malickmanso" target="_blank" rel="noopener"><span class="contact-lbl">LinkedIn</span><span class="contact-val">linkedin.com/in/malickmanso</span><svg class="chev" viewBox="0 0 12 20" aria-hidden="true"><path d="M3 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="contact-link" href="tel:+32456921365"><span class="contact-lbl">Phone</span><span class="contact-val">+32 (0) 456 921 365</span><svg class="chev" viewBox="0 0 12 20" aria-hidden="true"><path d="M3 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</div>
+</div></section>
 </main>
 
-<footer class="footer closing" id="contact" aria-labelledby="close-h">
-  <div class="wrap">
-    <div class="closing__cta close--type">
-      <div class="section-head"><h2 id="close-h">Download my project manager CV</h2><p>Two pages, in English. The Product Owner CV is at the top of the page.</p></div>
-      <a class="btn btn--primary btn--xl btn--wide" href="malick-manso-cv.pdf" download>Download PM CV<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
-    </div>
-    <div class="closing__links">
-      <div class="grid">
-        <div class="span-4 stack-4">
-          <a class="nav__logo" href="#top">Malick Manso</a>
-          <p class="footer__lede">Digital and IT project manager in Sint-Truiden</p>
-        </div>
-        <div class="span-2 footer__col"><h3>Work</h3><ul><li><a href="#products">Products</a></li><li><a href="#work">Case studies</a></li></ul></div><div class="span-2 footer__col"><h3>Background</h3><ul><li><a href="#experience">Experience</a></li><li><a href="#credentials">Credentials</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Contact</h3><ul><li><a href="https://linkedin.com/in/malickmanso" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="tel:+32456921365">Phone</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Language</h3><ul><li><a href="index.html" hreflang="en" lang="en">English</a></li><li><a href="nl.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="fr.html" hreflang="fr" lang="fr">Français</a></li></ul></div>
-      </div>
-      <div class="footer__legal">
-        <span>&copy; 2026 Malick Manso</span>
-        <div class="socials"></div>
-        <span class="credits">Press pages: Visão and Expresso, 13 and 16 August 2013</span>
-      </div>
-    </div>
-  </div>
-</footer>
-<script type="module" src="assets/system.js"></script>
-<script type="module" src="assets/motion/motion.js"></script>
-<script type="module" src="assets/layout/layout.js"></script>
+<footer><div class="wrap"><span>© 2026 Malick Manso · Belgium · Project Manager</span><span>malickmanso.com</span></div></footer>
+
+<a class="pill pill-fill float-cv" id="floatCv" href="malick-manso-cv.pdf" download aria-label="Download CV" hidden><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9.2M6.2 8.8 10 12.6l3.8-3.8M4 15.5h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>CV</a>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+<script>
+(function(){
+  var bar=document.getElementById('bar');
+  function onScroll(){bar.classList.toggle('is-scrolled',window.scrollY>4)}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // Menu sheet
+  var btn=document.getElementById('menuBtn'),sheet=document.getElementById('sheet'),scrim=document.getElementById('scrim'),closeBtn=document.getElementById('sheetClose');
+  function openSheet(){sheet.classList.add('open');scrim.classList.add('open');sheet.inert=false;sheet.removeAttribute('aria-hidden');btn.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';setTimeout(function(){closeBtn.focus()},60)}
+  function closeSheet(focus){if(!sheet.classList.contains('open'))return;sheet.classList.remove('open');scrim.classList.remove('open');sheet.inert=true;sheet.setAttribute('aria-hidden','true');btn.setAttribute('aria-expanded','false');document.body.style.overflow='';if(focus!==false)btn.focus()}
+  btn.addEventListener('click',openSheet);closeBtn.addEventListener('click',closeSheet);scrim.addEventListener('click',closeSheet);
+  sheet.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){closeSheet(false)})});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeSheet()});
+  matchMedia('(min-width:1024px)').addEventListener('change',function(m){if(m.matches)closeSheet(false)});
+
+  if(!('IntersectionObserver' in window))return;
+  // Phone CV button: only once the hero buttons have scrolled away
+  var fcv=document.getElementById('floatCv'),acts=document.getElementById('heroActions');
+  new IntersectionObserver(function(es){fcv.hidden=es[0].isIntersecting}).observe(acts);
+
+  // Section and case highlighting
+  function spy(targets,links){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;
+      links.forEach(function(a){if(a.getAttribute('href')==='#'+e.target.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})})},
+      {rootMargin:'-40% 0px -55% 0px'});
+    targets.forEach(function(t){if(t)io.observe(t)});
+  }
+  var nav=[].slice.call(document.querySelectorAll('.links a'));
+  spy(nav.map(function(a){return document.querySelector(a.getAttribute('href'))}),nav);
+  var ci=[].slice.call(document.querySelectorAll('.case-index a'));
+  spy(ci.map(function(a){return document.querySelector(a.getAttribute('href'))}),ci);
+})();
+</script>
 </body>
 </html>
